@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "description": "Original explanatory illustrations matching Penta AI homepage feature panels. Values are examples; not product screenshots.",
+  "assets": [
+    {
+      "slug": "css-flex-column-nested-scroll",
+      "alt": "A fixed-height frame contains a header and a locally scrolling note region; the intermediate flex item has a zero minimum height.",
+      "source": "/blog/covers/css-flex-column-nested-scroll.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-flex-column-nested-scroll.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 16426
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-flex-column-nested-scroll-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7054
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-flex-column-nested-scroll-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2754
+        }
+      ]
+    },
+    {
+      "slug": "css-cqi-container-unit-reference",
+      "alt": "A 400-pixel query container gives five cqi a value of twenty pixels; halving the container gives ten pixels in the horizontal-writing example.",
+      "source": "/blog/covers/css-cqi-container-unit-reference.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-cqi-container-unit-reference.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 16822
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-cqi-container-unit-reference-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7672
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-cqi-container-unit-reference-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2774
+        }
+      ]
+    },
+    {
+      "slug": "css-anchor-positioning-basic-association",
+      "alt": "An anchor marker exposes a name and a note uses its left and bottom edges for positioning, with normal document flow as a fallback.",
+      "source": "/blog/covers/css-anchor-positioning-basic-association.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-anchor-positioning-basic-association.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 24432
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-anchor-positioning-basic-association-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 10718
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-anchor-positioning-basic-association-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3902
+        }
+      ]
+    },
+    {
+      "slug": "css-style-query-density-token",
+      "alt": "A compact ancestor token changes a descendant item’s block padding while the base comfortable spacing remains a fallback.",
+      "source": "/blog/covers/css-style-query-density-token.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-style-query-density-token.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 18530
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-style-query-density-token-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8328
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-style-query-density-token-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3224
+        }
+      ]
+    },
+    {
+      "slug": "css-starting-style-inserted-notice",
+      "alt": "Three notice cards show the conceptual progression from starting opacity zero to a fully visible ordinary style.",
+      "source": "/blog/covers/css-starting-style-inserted-notice.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-starting-style-inserted-notice.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 18828
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-starting-style-inserted-notice-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8564
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-starting-style-inserted-notice-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3286
+        }
+      ]
+    },
+    {
+      "slug": "css-fallback-font-metric-overrides",
+      "alt": "A specimen baseline separates ascent and descent regions, emphasizing that fallback metric percentages require measurement.",
+      "source": "/blog/covers/css-fallback-font-metric-overrides.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-fallback-font-metric-overrides.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 19262
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-fallback-font-metric-overrides-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 9112
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-fallback-font-metric-overrides-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3726
+        }
+      ]
+    },
+    {
+      "slug": "css-lh-spacing-line-height",
+      "alt": "A twenty-pixel font with a one-point-five line-height resolves one lh of end margin to thirty pixels.",
+      "source": "/blog/covers/css-lh-spacing-line-height.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-lh-spacing-line-height.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 17860
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-lh-spacing-line-height-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7802
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-lh-spacing-line-height-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3278
+        }
+      ]
+    },
+    {
+      "slug": "css-display-p3-fallback-palette",
+      "alt": "A baseline sRGB accent and a separately defined Display-P3 enhancement are shown as labeled palette branches, not a color-accurate gamut comparison.",
+      "source": "/blog/covers/css-display-p3-fallback-palette.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-display-p3-fallback-palette.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 15936
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-display-p3-fallback-palette-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7182
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-display-p3-fallback-palette-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2938
+        }
+      ]
+    },
+    {
+      "slug": "javascript-cssrules-access-boundary",
+      "alt": "A stylesheet inventory distinguishes readable rules from a restricted rule list while keeping both sheets in the report.",
+      "source": "/blog/covers/javascript-cssrules-access-boundary.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-cssrules-access-boundary.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 19630
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-cssrules-access-boundary-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8702
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-cssrules-access-boundary-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3314
+        }
+      ]
+    },
+    {
+      "slug": "javascript-shared-adopted-stylesheets",
+      "alt": "A single constructed stylesheet branches to two shadow roots so an update affects both adopting components.",
+      "source": "/blog/covers/javascript-shared-adopted-stylesheets.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-shared-adopted-stylesheets.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 20812
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-shared-adopted-stylesheets-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 9590
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-shared-adopted-stylesheets-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3794
+        }
+      ]
+    },
+    {
+      "slug": "javascript-checkvisibility-rendering-state",
+      "alt": "A rendering check passes an offscreen element in a conceptual diagram, illustrating that viewport intersection is a separate question.",
+      "source": "/blog/covers/javascript-checkvisibility-rendering-state.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-checkvisibility-rendering-state.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 16236
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-checkvisibility-rendering-state-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7036
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-checkvisibility-rendering-state-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2752
+        }
+      ]
+    },
+    {
+      "slug": "javascript-visibilitychange-cosmetic-timer",
+      "alt": "Visible and hidden document states respectively run and stop one cosmetic timer, with cleanup removing its listener.",
+      "source": "/blog/covers/javascript-visibilitychange-cosmetic-timer.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-visibilitychange-cosmetic-timer.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 16430
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-visibilitychange-cosmetic-timer-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7384
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-visibilitychange-cosmetic-timer-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2758
+        }
+      ]
+    },
+    {
+      "slug": "javascript-resource-transfer-size-cache",
+      "alt": "A zero transfer-size observation branches to possible cache retrieval or restricted timing data, requiring corroborating network evidence.",
+      "source": "/blog/covers/javascript-resource-transfer-size-cache.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-resource-transfer-size-cache.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 18052
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-resource-transfer-size-cache-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7980
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-resource-transfer-size-cache-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3028
+        }
+      ]
+    },
+    {
+      "slug": "svg-pointer-coordinates-screen-matrix",
+      "alt": "A pointer in viewport space is transformed through an inverse screen matrix into local SVG coordinates.",
+      "source": "/blog/covers/svg-pointer-coordinates-screen-matrix.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/svg-pointer-coordinates-screen-matrix.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 18640
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/svg-pointer-coordinates-screen-matrix-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8224
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/svg-pointer-coordinates-screen-matrix-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3134
+        }
+      ]
+    },
+    {
+      "slug": "html-valueasnumber-empty-input",
+      "alt": "Three number-input states show blank returning NaN, zero as a valid numeric value, and three violating an even-number step constraint.",
+      "source": "/blog/covers/html-valueasnumber-empty-input.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/html-valueasnumber-empty-input.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 16968
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/html-valueasnumber-empty-input-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7170
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/html-valueasnumber-empty-input-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2760
+        }
+      ]
+    },
+    {
+      "slug": "html-valueasdate-utc-calendar-day",
+      "alt": "A date-only input remains December fifteenth under UTC getters while local interpretation of the midnight instant can fall on the previous evening.",
+      "source": "/blog/covers/html-valueasdate-utc-calendar-day.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/html-valueasdate-utc-calendar-day.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 20528
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/html-valueasdate-utc-calendar-day-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 9406
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/html-valueasdate-utc-calendar-day-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3552
+        }
+      ]
+    },
+    {
+      "slug": "html-dialog-returnvalue-reset",
+      "alt": "A dialog lifecycle moves from a blank result at opening to the current selected result at closure, avoiding a stale previous choice.",
+      "source": "/blog/covers/html-dialog-returnvalue-reset.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/html-dialog-returnvalue-reset.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 20076
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/html-dialog-returnvalue-reset-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8826
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/html-dialog-returnvalue-reset-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3406
+        }
+      ]
+    },
+    {
+      "slug": "html-label-activation-double-toggle",
+      "alt": "An associated label activates a checkbox, and a change listener renders its state without a competing wrapper click toggle.",
+      "source": "/blog/covers/html-label-activation-double-toggle.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/html-label-activation-double-toggle.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 20800
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/html-label-activation-double-toggle-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 9682
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/html-label-activation-double-toggle-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3546
+        }
+      ]
+    },
+    {
+      "slug": "html-formdata-event-context-field",
+      "alt": "A form’s component value is joined by one review context field through the formdata event, with no network request implied.",
+      "source": "/blog/covers/html-formdata-event-context-field.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/html-formdata-event-context-field.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 17386
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/html-formdata-event-context-field-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7968
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/html-formdata-event-context-field-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3062
+        }
+      ]
+    },
+    {
+      "slug": "html-dirname-submitted-direction",
+      "alt": "A review note has a separate note.dir value of rtl, while direction remains distinct from language or locale.",
+      "source": "/blog/covers/html-dirname-submitted-direction.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/html-dirname-submitted-direction.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 16484
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/html-dirname-submitted-direction-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7320
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/html-dirname-submitted-direction-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2894
+        }
+      ]
+    }
+  ]
+}

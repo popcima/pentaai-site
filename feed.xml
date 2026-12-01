@@ -5,7 +5,7 @@
     <link>https://pentaai.site/blog/</link>
     <description>Practical guides to website fonts, colors, CSS and design systems.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>How to Extract a Design System from an Existing Website</title>
       <link>https://pentaai.site/blog/extract-design-system-from-website/</link>
@@ -2613,6 +2613,166 @@
       <category>Design systems</category>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://pentaai.site/blog/javascript-setproperty-token-preview/</guid>
+    </item>
+    <item>
+      <title>Fix a Flex Column That Pushes Its Scroll Panel Offscreen</title>
+      <link>https://pentaai.site/blog/css-flex-column-nested-scroll/</link>
+      <description>Trace the height constraint through nested flex items, apply min-height: 0 at the shrinking boundary, and keep overflow on the intended scroll region.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-flex-column-nested-scroll/</guid>
+    </item>
+    <item>
+      <title>Find Which Container a cqi Length Actually Uses</title>
+      <link>https://pentaai.site/blog/css-cqi-container-unit-reference/</link>
+      <description>Inspect cqi lengths against the nearest eligible inline-size container, recognize viewport fallback, and constrain fluid component spacing deliberately.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-cqi-container-unit-reference/</guid>
+    </item>
+    <item>
+      <title>Connect a CSS Positioned Note to Its Anchor</title>
+      <link>https://pentaai.site/blog/css-anchor-positioning-basic-association/</link>
+      <description>Use anchor-name, position-anchor and anchor() together, retain an ordinary-flow fallback, and inspect placement before adding popup behavior.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-anchor-positioning-basic-association/</guid>
+    </item>
+    <item>
+      <title>Use a Container Style Query for a Density Token</title>
+      <link>https://pentaai.site/blog/css-style-query-density-token/</link>
+      <description>Query an ancestor custom property to adjust descendant spacing, distinguish style queries from size queries, and preserve a comfortable fallback.</description>
+      <category>Design systems</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-style-query-density-token/</guid>
+    </item>
+    <item>
+      <title>Give an Inserted Notice an Entry Transition with starting-style</title>
+      <link>https://pentaai.site/blog/css-starting-style-inserted-notice/</link>
+      <description>Define an initial opacity for a newly inserted element, keep its resting state visible, and respect reduced motion without coupling content to transition events.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-starting-style-inserted-notice/</guid>
+    </item>
+    <item>
+      <title>Inspect Fallback Font Metrics Before Choosing Overrides</title>
+      <link>https://pentaai.site/blog/css-fallback-font-metric-overrides/</link>
+      <description>Separate ascent, descent and line gap from glyph size, and evaluate fallback font metric overrides with measured text specimens instead of copied percentages.</description>
+      <category>Typography</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-fallback-font-metric-overrides/</guid>
+    </item>
+    <item>
+      <title>Use lh Spacing Without Mistaking It for Measured Text Height</title>
+      <link>https://pentaai.site/blog/css-lh-spacing-line-height/</link>
+      <description>Tie spacing to computed line-height, compare lh with rlh, and avoid assuming one unit always equals the height of a rendered line box.</description>
+      <category>Typography</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-lh-spacing-line-height/</guid>
+    </item>
+    <item>
+      <title>Add a Display-P3 Accent with an Explicit sRGB Fallback</title>
+      <link>https://pentaai.site/blog/css-display-p3-fallback-palette/</link>
+      <description>Keep a usable baseline palette, gate a wider-gamut color deliberately, and review real display output instead of treating CSS support as visual proof.</description>
+      <category>Color</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-display-p3-fallback-palette/</guid>
+    </item>
+    <item>
+      <title>Inventory Stylesheets Without Failing on an Unreadable cssRules List</title>
+      <link>https://pentaai.site/blog/javascript-cssrules-access-boundary/</link>
+      <description>Catch restricted stylesheet reads, distinguish CSSOM access from applied styles, and use a read-only inventory during browser inspection.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-cssrules-access-boundary/</guid>
+    </item>
+    <item>
+      <title>Understand Shared Updates in Adopted Stylesheets</title>
+      <link>https://pentaai.site/blog/javascript-shared-adopted-stylesheets/</link>
+      <description>Share one constructed stylesheet between shadow roots, observe the effect of a single update, and decide when components need independent style ownership.</description>
+      <category>Design systems</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-shared-adopted-stylesheets/</guid>
+    </item>
+    <item>
+      <title>Use checkVisibility Without Claiming an Element Was Seen</title>
+      <link>https://pentaai.site/blog/javascript-checkvisibility-rendering-state/</link>
+      <description>Choose visibility checks explicitly and separate rendering conditions from viewport intersection, occlusion, focusability and actual user attention.</description>
+      <category>Accessibility</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-checkvisibility-rendering-state/</guid>
+    </item>
+    <item>
+      <title>Pause a Cosmetic Timer When the Page Becomes Hidden</title>
+      <link>https://pentaai.site/blog/javascript-visibilitychange-cosmetic-timer/</link>
+      <description>Use visibilitychange to stop optional interface updates, prevent duplicate timers on resume, and clean up the listener when the component is removed.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-visibilitychange-cosmetic-timer/</guid>
+    </item>
+    <item>
+      <title>Read transferSize Without Mislabeling Every Zero as a Cache Hit</title>
+      <link>https://pentaai.site/blog/javascript-resource-transfer-size-cache/</link>
+      <description>Inspect Resource Timing sizes, account for cross-origin timing restrictions, and corroborate cache conclusions with browser network evidence.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-resource-transfer-size-cache/</guid>
+    </item>
+    <item>
+      <title>Convert Pointer Coordinates into an SVG’s Local Space</title>
+      <link>https://pentaai.site/blog/svg-pointer-coordinates-screen-matrix/</link>
+      <description>Use the inverse screen transformation matrix for an SVG diagnostic, account for viewBox scaling, and reject unusable matrix results.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/svg-pointer-coordinates-screen-matrix/</guid>
+    </item>
+    <item>
+      <title>Keep an Empty Number Input Distinct from Zero</title>
+      <link>https://pentaai.site/blog/html-valueasnumber-empty-input/</link>
+      <description>Read valueAsNumber, handle NaN explicitly, and check numeric validity separately before applying an input value to a spacing preview.</description>
+      <category>Design systems</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-valueasnumber-empty-input/</guid>
+    </item>
+    <item>
+      <title>Avoid a One-Day Shift When Reading a Date Input</title>
+      <link>https://pentaai.site/blog/html-valueasdate-utc-calendar-day/</link>
+      <description>Treat a date input as a calendar date, use UTC getters with valueAsDate, and test US time zones before formatting a selected day.</description>
+      <category>Design systems</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-valueasdate-utc-calendar-day/</guid>
+    </item>
+    <item>
+      <title>Reset Dialog Results Before Reopening a Confirmation</title>
+      <link>https://pentaai.site/blog/html-dialog-returnvalue-reset/</link>
+      <description>Read a dialog result on close, reset stale returnValue before showModal, and distinguish Escape cancellation from a chosen button value.</description>
+      <category>Accessibility</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-dialog-returnvalue-reset/</guid>
+    </item>
+    <item>
+      <title>Fix a Checkbox That Toggles Twice When Its Label Is Clicked</title>
+      <link>https://pentaai.site/blog/html-label-activation-double-toggle/</link>
+      <description>Let the native label activate its checkbox, listen for change on the control, and avoid duplicating state changes in a wrapper click listener.</description>
+      <category>Accessibility</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-label-activation-double-toggle/</guid>
+    </item>
+    <item>
+      <title>Add a Context Field Through the formdata Event</title>
+      <link>https://pentaai.site/blog/html-formdata-event-context-field/</link>
+      <description>Update the constructed form entry list with event.formData, avoid recursive construction, and keep serialization separate from validation and submission.</description>
+      <category>Design systems</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-formdata-event-context-field/</guid>
+    </item>
+    <item>
+      <title>Preserve a Text Field’s Direction with dirname</title>
+      <link>https://pentaai.site/blog/html-dirname-submitted-direction/</link>
+      <description>Submit a text control’s direction alongside its value, inspect the added FormData field, and keep writing direction separate from language detection.</description>
+      <category>Accessibility</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-dirname-submitted-direction/</guid>
     </item>
   </channel>
 </rss>
