@@ -469,5 +469,33 @@
       "https://pentaai.site/blog/javascript-transitionend-filter-cancellation/",
       "https://pentaai.site/blog/javascript-setproperty-token-preview/"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "count": 20,
+    "commit": "6808fbde6598bfafaafe198cd22373c078a923a9",
+    "deployment": "GitHub Pages built; all 83 checked public URLs returned HTTP 200 and matched the build: twenty articles, sixty WebP cover variants, blog index, sitemap and RSS. Live desktop/mobile checks passed. Live library has 346 guides; sitemap has 350 URLs.",
+    "urls": [
+      "https://pentaai.site/blog/css-flex-column-nested-scroll/",
+      "https://pentaai.site/blog/css-cqi-container-unit-reference/",
+      "https://pentaai.site/blog/css-anchor-positioning-basic-association/",
+      "https://pentaai.site/blog/css-style-query-density-token/",
+      "https://pentaai.site/blog/css-starting-style-inserted-notice/",
+      "https://pentaai.site/blog/css-fallback-font-metric-overrides/",
+      "https://pentaai.site/blog/css-lh-spacing-line-height/",
+      "https://pentaai.site/blog/css-display-p3-fallback-palette/",
+      "https://pentaai.site/blog/javascript-cssrules-access-boundary/",
+      "https://pentaai.site/blog/javascript-shared-adopted-stylesheets/",
+      "https://pentaai.site/blog/javascript-checkvisibility-rendering-state/",
+      "https://pentaai.site/blog/javascript-visibilitychange-cosmetic-timer/",
+      "https://pentaai.site/blog/javascript-resource-transfer-size-cache/",
+      "https://pentaai.site/blog/svg-pointer-coordinates-screen-matrix/",
+      "https://pentaai.site/blog/html-valueasnumber-empty-input/",
+      "https://pentaai.site/blog/html-valueasdate-utc-calendar-day/",
+      "https://pentaai.site/blog/html-dialog-returnvalue-reset/",
+      "https://pentaai.site/blog/html-label-activation-double-toggle/",
+      "https://pentaai.site/blog/html-formdata-event-context-field/",
+      "https://pentaai.site/blog/html-dirname-submitted-direction/"
+    ]
   }
 ]
