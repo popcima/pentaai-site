@@ -497,5 +497,33 @@
       "https://pentaai.site/blog/html-formdata-event-context-field/",
       "https://pentaai.site/blog/html-dirname-submitted-direction/"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "count": 20,
+    "commit": "cb10f7622b0d1beef03fa1481cb77fcda42992d6",
+    "deployment": "GitHub Pages built; blog index, sitemap, RSS and all twenty new article URLs returned HTTP 200. Live sitemap has 370 URLs and the library has 366 guides. Desktop/mobile rendering was checked against the approved layout.",
+    "urls": [
+      "https://pentaai.site/blog/css-safe-center-overflow-alignment/",
+      "https://pentaai.site/blog/css-grid-auto-columns-horizontal-rail/",
+      "https://pentaai.site/blog/svg-getbbox-local-geometry/",
+      "https://pentaai.site/blog/svg-miterlimit-sharp-corner-spikes/",
+      "https://pentaai.site/blog/svg-gradientunits-shared-coordinate-space/",
+      "https://pentaai.site/blog/svg-group-opacity-overlap/",
+      "https://pentaai.site/blog/canvas-backing-store-css-size/",
+      "https://pentaai.site/blog/javascript-image-complete-broken-state/",
+      "https://pentaai.site/blog/javascript-anchor-href-resolved-url/",
+      "https://pentaai.site/blog/javascript-once-listener-filtering/",
+      "https://pentaai.site/blog/javascript-live-htmlcollection-removal/",
+      "https://pentaai.site/blog/css-read-only-selector-scope/",
+      "https://pentaai.site/blog/javascript-scrollend-settled-position/",
+      "https://pentaai.site/blog/javascript-clipboard-confirmed-feedback/",
+      "https://pentaai.site/blog/javascript-object-url-preview-cleanup/",
+      "https://pentaai.site/blog/javascript-shadow-active-element/",
+      "https://pentaai.site/blog/css-animation-composition-underlying-transform/",
+      "https://pentaai.site/blog/css-text-emphasis-layout-review/",
+      "https://pentaai.site/blog/javascript-fonts-check-not-font-proof/",
+      "https://pentaai.site/blog/css-empty-cells-table-borders/"
+    ]
   }
 ]
