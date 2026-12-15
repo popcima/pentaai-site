@@ -5,7 +5,7 @@
     <link>https://pentaai.site/blog/</link>
     <description>Practical guides to website fonts, colors, CSS and design systems.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>How to Extract a Design System from an Existing Website</title>
       <link>https://pentaai.site/blog/extract-design-system-from-website/</link>
@@ -2773,6 +2773,166 @@
       <category>Accessibility</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://pentaai.site/blog/html-dirname-submitted-direction/</guid>
+    </item>
+    <item>
+      <title>Keep Overflowing Flex Content Reachable with Safe Centering</title>
+      <link>https://pentaai.site/blog/css-safe-center-overflow-alignment/</link>
+      <description>Compare center with safe center and preserve start alignment when a flex row overflows, without confusing alignment with shrinking or scrolling.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-safe-center-overflow-alignment/</guid>
+    </item>
+    <item>
+      <title>Size Implicit Columns in a Horizontal CSS Grid Rail</title>
+      <link>https://pentaai.site/blog/css-grid-auto-columns-horizontal-rail/</link>
+      <description>Use grid-auto-flow and grid-auto-columns together, inspect newly created tracks, and keep a horizontal rail from overflowing the page.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-grid-auto-columns-horizontal-rail/</guid>
+    </item>
+    <item>
+      <title>Compare SVG getBBox with the Viewport Bounding Rectangle</title>
+      <link>https://pentaai.site/blog/svg-getbbox-local-geometry/</link>
+      <description>Measure local SVG geometry separately from transformed viewport bounds, and state whether stroke and other painted effects belong in the result.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/svg-getbbox-local-geometry/</guid>
+    </item>
+    <item>
+      <title>Control Sharp SVG Corner Spikes with stroke-miterlimit</title>
+      <link>https://pentaai.site/blog/svg-miterlimit-sharp-corner-spikes/</link>
+      <description>Inspect stroke joins and the miter ratio before editing path points, then compare corner treatment at the intended icon size.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/svg-miterlimit-sharp-corner-spikes/</guid>
+    </item>
+    <item>
+      <title>Align an SVG Gradient Across Multiple Shapes</title>
+      <link>https://pentaai.site/blog/svg-gradientunits-shared-coordinate-space/</link>
+      <description>Use userSpaceOnUse for a shared gradient field and compare it with a gradient normalized independently to each object’s bounds.</description>
+      <category>Color</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/svg-gradientunits-shared-coordinate-space/</guid>
+    </item>
+    <item>
+      <title>Choose Group Opacity or Fill Opacity for Overlapping SVG Shapes</title>
+      <link>https://pentaai.site/blog/svg-group-opacity-overlap/</link>
+      <description>Compare fading a completed SVG group with fading each fill independently, and inspect overlap seams before exporting translucent artwork.</description>
+      <category>Color</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/svg-group-opacity-overlap/</guid>
+    </item>
+    <item>
+      <title>Keep a Canvas Sharp by Separating CSS and Bitmap Sizes</title>
+      <link>https://pentaai.site/blog/canvas-backing-store-css-size/</link>
+      <description>Match canvas bitmap dimensions to the display ratio, scale drawing coordinates once, and restore drawing state after a resize.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/canvas-backing-store-css-size/</guid>
+    </item>
+    <item>
+      <title>Do Not Treat image.complete as a Successful Load</title>
+      <link>https://pentaai.site/blog/javascript-image-complete-broken-state/</link>
+      <description>Separate a settled image request from a usable image, inspect natural dimensions, and handle decoding failures in preview workflows.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-image-complete-broken-state/</guid>
+    </item>
+    <item>
+      <title>Inspect Authored and Resolved Link Destinations Separately</title>
+      <link>https://pentaai.site/blog/javascript-anchor-href-resolved-url/</link>
+      <description>Compare getAttribute with the anchor href property, inspect the base URL, and distinguish a missing href from an empty destination.</description>
+      <category>Design systems</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-anchor-href-resolved-url/</guid>
+    </item>
+    <item>
+      <title>Remove a Listener After the First Matching Event</title>
+      <link>https://pentaai.site/blog/javascript-once-listener-filtering/</link>
+      <description>Avoid consuming a once listener on an unrelated bubbling event, and remove a named handler only after the intended condition matches.</description>
+      <category>Design systems</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-once-listener-filtering/</guid>
+    </item>
+    <item>
+      <title>Avoid Skipping Elements While Editing a Live HTMLCollection</title>
+      <link>https://pentaai.site/blog/javascript-live-htmlcollection-removal/</link>
+      <description>Snapshot a live DOM collection before changing its membership, and distinguish a fixed list of references from frozen element state.</description>
+      <category>Design systems</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-live-htmlcollection-removal/</guid>
+    </item>
+    <item>
+      <title>Scope read-only Styles to the Controls You Intend</title>
+      <link>https://pentaai.site/blog/css-read-only-selector-scope/</link>
+      <description>Avoid styling ordinary paragraphs and containers with an unqualified :read-only selector, and separate editability from the readonly attribute.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-read-only-selector-scope/</guid>
+    </item>
+    <item>
+      <title>Read a Settled Scroll Position with scrollend</title>
+      <link>https://pentaai.site/blog/javascript-scrollend-settled-position/</link>
+      <description>Use the scroll container’s completion event, initialize state separately, and avoid treating a debounce timer as an identical signal.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-scrollend-settled-position/</guid>
+    </item>
+    <item>
+      <title>Show Copied Feedback Only After Clipboard Writing Succeeds</title>
+      <link>https://pentaai.site/blog/javascript-clipboard-confirmed-feedback/</link>
+      <description>Await writeText, handle unavailable or denied clipboard access, and preserve a selectable fallback for copying design tokens.</description>
+      <category>Accessibility</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-clipboard-confirmed-feedback/</guid>
+    </item>
+    <item>
+      <title>Release Object URLs When an Image Preview Is Replaced</title>
+      <link>https://pentaai.site/blog/javascript-object-url-preview-cleanup/</link>
+      <description>Own each blob URL for the lifetime of its preview, revoke superseded references, and keep an active image URL available for user interactions.</description>
+      <category>Design systems</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-object-url-preview-cleanup/</guid>
+    </item>
+    <item>
+      <title>Trace Keyboard Focus Through Open Shadow Roots</title>
+      <link>https://pentaai.site/blog/javascript-shadow-active-element/</link>
+      <description>Follow activeElement through accessible shadow roots, distinguish the host from the inner focused control, and respect closed and cross-document boundaries.</description>
+      <category>Accessibility</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-shadow-active-element/</guid>
+    </item>
+    <item>
+      <title>Preserve an Underlying Transform with Animation Composition</title>
+      <link>https://pentaai.site/blog/css-animation-composition-underlying-transform/</link>
+      <description>Compare replace and add on an animated transform, inspect the resulting order, and avoid treating every additive animation as simple numeric addition.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-animation-composition-underlying-transform/</guid>
+    </item>
+    <item>
+      <title>Review Text Emphasis Marks Without Clipping the Line</title>
+      <link>https://pentaai.site/blog/css-text-emphasis-layout-review/</link>
+      <description>Apply text-emphasis deliberately, inspect its separate position property, and test line spacing and inherited marks in multilingual text.</description>
+      <category>Typography</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-text-emphasis-layout-review/</guid>
+    </item>
+    <item>
+      <title>Do Not Use document.fonts.check as Proof of the Rendered Font</title>
+      <link>https://pentaai.site/blog/javascript-fonts-check-not-font-proof/</link>
+      <description>Interpret FontFaceSet.check narrowly, distinguish pending font loads from font identity, and confirm the actual rendered face in browser inspection.</description>
+      <category>Typography</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-fonts-check-not-font-proof/</guid>
+    </item>
+    <item>
+      <title>Explain Missing Table Borders Caused by empty-cells</title>
+      <link>https://pentaai.site/blog/css-empty-cells-table-borders/</link>
+      <description>Inspect empty-cells under the separate border model, distinguish hidden painting from missing data, and avoid using whitespace as a border repair.</description>
+      <category>CSS</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-empty-cells-table-borders/</guid>
     </item>
   </channel>
 </rss>

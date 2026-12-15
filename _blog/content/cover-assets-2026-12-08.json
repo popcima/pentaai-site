@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "description": "Original explanatory illustrations matching Penta AI homepage feature panels. Values are examples; not product screenshots.",
+  "assets": [
+    {
+      "slug": "css-safe-center-overflow-alignment",
+      "alt": "A wide rail centers three steps while a narrower rail keeps its first step aligned at the start.",
+      "source": "/blog/covers/css-safe-center-overflow-alignment.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-safe-center-overflow-alignment.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 17308
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-safe-center-overflow-alignment-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7538
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-safe-center-overflow-alignment-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3032
+        }
+      ]
+    },
+    {
+      "slug": "css-grid-auto-columns-horizontal-rail",
+      "alt": "A horizontal grid rail creates three equal implicit tracks with separate gaps between them.",
+      "source": "/blog/covers/css-grid-auto-columns-horizontal-rail.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-grid-auto-columns-horizontal-rail.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 19910
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-grid-auto-columns-horizontal-rail-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8354
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-grid-auto-columns-horizontal-rail-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3114
+        }
+      ]
+    },
+    {
+      "slug": "svg-getbbox-local-geometry",
+      "alt": "A forty-unit local rectangle is compared with its eighty-pixel viewport width after a two-times scale.",
+      "source": "/blog/covers/svg-getbbox-local-geometry.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/svg-getbbox-local-geometry.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 15880
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/svg-getbbox-local-geometry-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 6782
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/svg-getbbox-local-geometry-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2682
+        }
+      ]
+    },
+    {
+      "slug": "svg-miterlimit-sharp-corner-spikes",
+      "alt": "Matching narrow path corners compare a beveled low-limit join with a longer miter allowed by a larger limit.",
+      "source": "/blog/covers/svg-miterlimit-sharp-corner-spikes.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/svg-miterlimit-sharp-corner-spikes.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 17414
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/svg-miterlimit-sharp-corner-spikes-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8382
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/svg-miterlimit-sharp-corner-spikes-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3734
+        }
+      ]
+    },
+    {
+      "slug": "svg-gradientunits-shared-coordinate-space",
+      "alt": "Two separated rectangles sample different portions of a single user-space gradient rather than restarting the gradient independently.",
+      "source": "/blog/covers/svg-gradientunits-shared-coordinate-space.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/svg-gradientunits-shared-coordinate-space.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 13558
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/svg-gradientunits-shared-coordinate-space-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 6306
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/svg-gradientunits-shared-coordinate-space-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2614
+        }
+      ]
+    },
+    {
+      "slug": "svg-group-opacity-overlap",
+      "alt": "Two overlapping circles have uniform group transparency on the left and a darker independent-fill overlap on the right.",
+      "source": "/blog/covers/svg-group-opacity-overlap.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/svg-group-opacity-overlap.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 14400
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/svg-group-opacity-overlap-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 6576
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/svg-group-opacity-overlap-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2832
+        }
+      ]
+    },
+    {
+      "slug": "canvas-backing-store-css-size",
+      "alt": "A canvas with a three-hundred-pixel CSS width uses a six-hundred-pixel bitmap in the illustrative ratio-two example.",
+      "source": "/blog/covers/canvas-backing-store-css-size.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/canvas-backing-store-css-size.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 20602
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/canvas-backing-store-css-size-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8992
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/canvas-backing-store-css-size-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3412
+        }
+      ]
+    },
+    {
+      "slug": "javascript-image-complete-broken-state",
+      "alt": "Two image inspection rows both report complete while only the valid image has positive natural dimensions.",
+      "source": "/blog/covers/javascript-image-complete-broken-state.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-image-complete-broken-state.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 17044
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-image-complete-broken-state-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7368
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-image-complete-broken-state-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2884
+        }
+      ]
+    },
+    {
+      "slug": "javascript-anchor-href-resolved-url",
+      "alt": "A relative blog path is shown alongside its resolved absolute site URL, retaining the base-URL interpretation.",
+      "source": "/blog/covers/javascript-anchor-href-resolved-url.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-anchor-href-resolved-url.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 20302
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-anchor-href-resolved-url-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8716
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-anchor-href-resolved-url-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3368
+        }
+      ]
+    },
+    {
+      "slug": "javascript-once-listener-filtering",
+      "alt": "An unrelated click leaves a handler active, while the matching confirmation removes the listener.",
+      "source": "/blog/covers/javascript-once-listener-filtering.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-once-listener-filtering.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 18682
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-once-listener-filtering-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7942
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-once-listener-filtering-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3006
+        }
+      ]
+    },
+    {
+      "slug": "javascript-live-htmlcollection-removal",
+      "alt": "A live collection shrinks to zero when three classes are removed, while a saved array retains three references.",
+      "source": "/blog/covers/javascript-live-htmlcollection-removal.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-live-htmlcollection-removal.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 20168
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-live-htmlcollection-removal-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 9160
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-live-htmlcollection-removal-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3326
+        }
+      ]
+    },
+    {
+      "slug": "css-read-only-selector-scope",
+      "alt": "An ordinary paragraph and a readonly text field both match the pseudo-class, but a qualified input rule styles only the field.",
+      "source": "/blog/covers/css-read-only-selector-scope.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-read-only-selector-scope.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 20246
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-read-only-selector-scope-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 9134
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-read-only-selector-scope-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3410
+        }
+      ]
+    },
+    {
+      "slug": "javascript-scrollend-settled-position",
+      "alt": "A scroll region reports its settled position after movement, while an initial value is set separately.",
+      "source": "/blog/covers/javascript-scrollend-settled-position.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-scrollend-settled-position.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 14674
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-scrollend-settled-position-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 6596
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-scrollend-settled-position-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2552
+        }
+      ]
+    },
+    {
+      "slug": "javascript-clipboard-confirmed-feedback",
+      "alt": "A copy request branches to confirmed success or a manual-copy fallback after the promise settles.",
+      "source": "/blog/covers/javascript-clipboard-confirmed-feedback.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-clipboard-confirmed-feedback.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 20332
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-clipboard-confirmed-feedback-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 9022
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-clipboard-confirmed-feedback-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3338
+        }
+      ]
+    },
+    {
+      "slug": "javascript-object-url-preview-cleanup",
+      "alt": "An old object URL is released after replacing the preview, while the current URL stays active until disposal.",
+      "source": "/blog/covers/javascript-object-url-preview-cleanup.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-object-url-preview-cleanup.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 17994
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-object-url-preview-cleanup-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7722
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-object-url-preview-cleanup-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2990
+        }
+      ]
+    },
+    {
+      "slug": "javascript-shadow-active-element",
+      "alt": "An outer document reports a host while its open shadow root reports the inner focused button.",
+      "source": "/blog/covers/javascript-shadow-active-element.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-shadow-active-element.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 17006
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-shadow-active-element-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7408
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-shadow-active-element-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2658
+        }
+      ]
+    },
+    {
+      "slug": "css-animation-composition-underlying-transform",
+      "alt": "A twenty-pixel base translation plus a thirty-pixel effect gives fifty pixels under add, compared with thirty under replace.",
+      "source": "/blog/covers/css-animation-composition-underlying-transform.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-animation-composition-underlying-transform.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 19480
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-animation-composition-underlying-transform-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 8656
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-animation-composition-underlying-transform-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3204
+        }
+      ]
+    },
+    {
+      "slug": "css-text-emphasis-layout-review",
+      "alt": "A conceptual text line has emphasis dots above it with clearance from the neighboring line.",
+      "source": "/blog/covers/css-text-emphasis-layout-review.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-text-emphasis-layout-review.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 14456
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-text-emphasis-layout-review-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 6452
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-text-emphasis-layout-review-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2484
+        }
+      ]
+    },
+    {
+      "slug": "javascript-fonts-check-not-font-proof",
+      "alt": "A true FontFaceSet check is separated from the question of which font actually supplied the rendered glyphs.",
+      "source": "/blog/covers/javascript-fonts-check-not-font-proof.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/javascript-fonts-check-not-font-proof.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 23058
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/javascript-fonts-check-not-font-proof-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 10068
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/javascript-fonts-check-not-font-proof-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 3944
+        }
+      ]
+    },
+    {
+      "slug": "css-empty-cells-table-borders",
+      "alt": "A separate-border table shows a blank owner cell without a painted border while a populated status cell remains visible.",
+      "source": "/blog/covers/css-empty-cells-table-borders.svg",
+      "variants": [
+        {
+          "field": "cover",
+          "path": "/blog/covers/css-empty-cells-table-borders.webp",
+          "width": 1200,
+          "height": 630,
+          "bytes": 16064
+        },
+        {
+          "field": "coverSmall",
+          "path": "/blog/covers/css-empty-cells-table-borders-640.webp",
+          "width": 640,
+          "height": 336,
+          "bytes": 7280
+        },
+        {
+          "field": "coverThumbnail",
+          "path": "/blog/covers/css-empty-cells-table-borders-320.webp",
+          "width": 320,
+          "height": 168,
+          "bytes": 2982
+        }
+      ]
+    }
+  ]
+}
