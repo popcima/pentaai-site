@@ -5,7 +5,7 @@
     <link>https://pentaai.site/blog/</link>
     <description>Practical guides to website fonts, colors, CSS and design systems.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>How to Extract a Design System from an Existing Website</title>
       <link>https://pentaai.site/blog/extract-design-system-from-website/</link>
@@ -2933,6 +2933,166 @@
       <category>CSS</category>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://pentaai.site/blog/css-empty-cells-table-borders/</guid>
+    </item>
+    <item>
+      <title>Use scrollbar-gutter to Prevent Centered UI from Jumping</title>
+      <link>https://pentaai.site/blog/css-scrollbar-gutter-layout-shift/</link>
+      <description>Use scrollbar-gutter to Prevent Centered UI from Jumping. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>CSS</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-scrollbar-gutter-layout-shift/</guid>
+    </item>
+    <item>
+      <title>Use field-sizing Carefully on Auto-Growing Controls</title>
+      <link>https://pentaai.site/blog/css-field-sizing-contenteditable-control/</link>
+      <description>Use field-sizing Carefully on Auto-Growing Controls. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>CSS</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-field-sizing-contenteditable-control/</guid>
+    </item>
+    <item>
+      <title>Use text-wrap balance for Stable Headings</title>
+      <link>https://pentaai.site/blog/css-text-wrap-balance-headings/</link>
+      <description>Use text-wrap balance for Stable Headings. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Typography</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-text-wrap-balance-headings/</guid>
+    </item>
+    <item>
+      <title>Explain Why height auto Transitions Need interpolate-size</title>
+      <link>https://pentaai.site/blog/css-interpolate-size-auto-transitions/</link>
+      <description>Explain Why height auto Transitions Need interpolate-size. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>CSS</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-interpolate-size-auto-transitions/</guid>
+    </item>
+    <item>
+      <title>Use contrast-color as a Hint, Not a Full Palette System</title>
+      <link>https://pentaai.site/blog/css-contrast-color-readable-pairs/</link>
+      <description>Use contrast-color as a Hint, Not a Full Palette System. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Accessibility</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-contrast-color-readable-pairs/</guid>
+    </item>
+    <item>
+      <title>Scope light-dark Theme Tokens at the Root</title>
+      <link>https://pentaai.site/blog/css-light-dark-theme-tokens/</link>
+      <description>Scope light-dark Theme Tokens at the Root. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Design systems</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-light-dark-theme-tokens/</guid>
+    </item>
+    <item>
+      <title>Style Text Ranges with Custom Highlights</title>
+      <link>https://pentaai.site/blog/css-custom-highlight-api-selection/</link>
+      <description>Style Text Ranges with Custom Highlights. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Accessibility</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-custom-highlight-api-selection/</guid>
+    </item>
+    <item>
+      <title>Give Anchor Positioning a Useful Fallback</title>
+      <link>https://pentaai.site/blog/css-anchor-positioning-fallbacks/</link>
+      <description>Give Anchor Positioning a Useful Fallback. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>CSS</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-anchor-positioning-fallbacks/</guid>
+    </item>
+    <item>
+      <title>Read ResizeObserver Loop Warnings as Feedback</title>
+      <link>https://pentaai.site/blog/javascript-resizeobserver-loop-diagnostic/</link>
+      <description>Read ResizeObserver Loop Warnings as Feedback. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Website inspection</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-resizeobserver-loop-diagnostic/</guid>
+    </item>
+    <item>
+      <title>Inspect IntersectionObserver before Lazy Loading Images</title>
+      <link>https://pentaai.site/blog/javascript-intersectionobserver-lazy-images/</link>
+      <description>Inspect IntersectionObserver before Lazy Loading Images. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Website inspection</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-intersectionobserver-lazy-images/</guid>
+    </item>
+    <item>
+      <title>Find Main-Thread Long Tasks with PerformanceObserver</title>
+      <link>https://pentaai.site/blog/javascript-performanceobserver-longtasks/</link>
+      <description>Find Main-Thread Long Tasks with PerformanceObserver. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Website inspection</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-performanceobserver-longtasks/</guid>
+    </item>
+    <item>
+      <title>Separate Server Delay from Render Delay</title>
+      <link>https://pentaai.site/blog/javascript-navigation-timing-server-delay/</link>
+      <description>Separate Server Delay from Render Delay. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Website inspection</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-navigation-timing-server-delay/</guid>
+    </item>
+    <item>
+      <title>Inspect ARIA Reflection before Setting Attributes</title>
+      <link>https://pentaai.site/blog/javascript-element-aria-reflection/</link>
+      <description>Inspect ARIA Reflection before Setting Attributes. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Accessibility</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-element-aria-reflection/</guid>
+    </item>
+    <item>
+      <title>Use inert to Audit Modal Focus Boundaries</title>
+      <link>https://pentaai.site/blog/javascript-inert-focus-traps/</link>
+      <description>Use inert to Audit Modal Focus Boundaries. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Accessibility</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-inert-focus-traps/</guid>
+    </item>
+    <item>
+      <title>Use VisualViewport for Mobile Keyboard Layouts</title>
+      <link>https://pentaai.site/blog/javascript-visualviewport-keyboard/</link>
+      <description>Use VisualViewport for Mobile Keyboard Layouts. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Accessibility</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-visualviewport-keyboard/</guid>
+    </item>
+    <item>
+      <title>Treat structuredClone as Data Copying, Not Prototype Copying</title>
+      <link>https://pentaai.site/blog/javascript-structuredclone-prototypes/</link>
+      <description>Treat structuredClone as Data Copying, Not Prototype Copying. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>JavaScript</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-structuredclone-prototypes/</guid>
+    </item>
+    <item>
+      <title>Return Focus after Closing a Dialog</title>
+      <link>https://pentaai.site/blog/html-dialog-modal-return-focus/</link>
+      <description>Return Focus after Closing a Dialog. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Accessibility</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-dialog-modal-return-focus/</guid>
+    </item>
+    <item>
+      <title>Audit autocomplete Tokens against the User Task</title>
+      <link>https://pentaai.site/blog/html-input-autocomplete-tokens/</link>
+      <description>Audit autocomplete Tokens against the User Task. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Forms</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-input-autocomplete-tokens/</guid>
+    </item>
+    <item>
+      <title>Check Customizable select Support before Styling</title>
+      <link>https://pentaai.site/blog/html-select-customizable-select/</link>
+      <description>Check Customizable select Support before Styling. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>Forms</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-select-customizable-select/</guid>
+    </item>
+    <item>
+      <title>Use vector-effect for Scale-Proof SVG Strokes</title>
+      <link>https://pentaai.site/blog/svg-vector-effect-non-scaling-stroke/</link>
+      <description>Use vector-effect for Scale-Proof SVG Strokes. Use a focused fixture, inspect the relevant browser state, and document a reliable handoff check.</description>
+      <category>SVG</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/svg-vector-effect-non-scaling-stroke/</guid>
     </item>
   </channel>
 </rss>
