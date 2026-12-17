@@ -525,5 +525,33 @@
       "https://pentaai.site/blog/javascript-fonts-check-not-font-proof/",
       "https://pentaai.site/blog/css-empty-cells-table-borders/"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "count": 20,
+    "commit": "e9c567012f831ee81bedc314b6ae9f6a922c19ed",
+    "deployment": "GitHub Pages built; blog index, sitemap, RSS and all twenty new article URLs returned HTTP 200. Live sitemap has 390 URLs and the library has 386 guides.",
+    "urls": [
+      "https://pentaai.site/blog/css-scrollbar-gutter-layout-shift/",
+      "https://pentaai.site/blog/css-field-sizing-contenteditable-control/",
+      "https://pentaai.site/blog/css-text-wrap-balance-headings/",
+      "https://pentaai.site/blog/css-interpolate-size-auto-transitions/",
+      "https://pentaai.site/blog/css-contrast-color-readable-pairs/",
+      "https://pentaai.site/blog/css-light-dark-theme-tokens/",
+      "https://pentaai.site/blog/css-custom-highlight-api-selection/",
+      "https://pentaai.site/blog/css-anchor-positioning-fallbacks/",
+      "https://pentaai.site/blog/javascript-resizeobserver-loop-diagnostic/",
+      "https://pentaai.site/blog/javascript-intersectionobserver-lazy-images/",
+      "https://pentaai.site/blog/javascript-performanceobserver-longtasks/",
+      "https://pentaai.site/blog/javascript-navigation-timing-server-delay/",
+      "https://pentaai.site/blog/javascript-element-aria-reflection/",
+      "https://pentaai.site/blog/javascript-inert-focus-traps/",
+      "https://pentaai.site/blog/javascript-visualviewport-keyboard/",
+      "https://pentaai.site/blog/javascript-structuredclone-prototypes/",
+      "https://pentaai.site/blog/html-dialog-modal-return-focus/",
+      "https://pentaai.site/blog/html-input-autocomplete-tokens/",
+      "https://pentaai.site/blog/html-select-customizable-select/",
+      "https://pentaai.site/blog/svg-vector-effect-non-scaling-stroke/"
+    ]
   }
 ]
