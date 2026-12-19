@@ -553,5 +553,31 @@
       "https://pentaai.site/blog/html-select-customizable-select/",
       "https://pentaai.site/blog/svg-vector-effect-non-scaling-stroke/"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "count": 18,
+    "commit": "6cac62abb9c34e9664b1db0327041a51e67dc8e7",
+    "deployment": "Published 18 distinct guides after duplicate-intent reconciliation. GitHub Pages built; blog index, sitemap, RSS and all eighteen new article URLs returned HTTP 200. Live sitemap has 408 URLs and the library has 404 guides.",
+    "urls": [
+      "https://pentaai.site/blog/css-overscroll-behavior-modal/",
+      "https://pentaai.site/blog/css-scroll-snap-stop-review/",
+      "https://pentaai.site/blog/css-caret-color-input-state/",
+      "https://pentaai.site/blog/css-appearance-native-control-debug/",
+      "https://pentaai.site/blog/css-user-select-copy-affordance/",
+      "https://pentaai.site/blog/css-pointer-events-overlay-debug/",
+      "https://pentaai.site/blog/javascript-pointercapture-drag-review/",
+      "https://pentaai.site/blog/javascript-event-composed-shadow-dom/",
+      "https://pentaai.site/blog/javascript-mutationobserver-batch-changes/",
+      "https://pentaai.site/blog/javascript-queuemicrotask-state-order/",
+      "https://pentaai.site/blog/javascript-abortcontroller-fetch-cleanup/",
+      "https://pentaai.site/blog/javascript-urlsearchparams-form-state/",
+      "https://pentaai.site/blog/javascript-history-pushstate-scroll/",
+      "https://pentaai.site/blog/html-button-formaction-workflow/",
+      "https://pentaai.site/blog/html-output-for-validation-message/",
+      "https://pentaai.site/blog/html-details-summary-keyboard/",
+      "https://pentaai.site/blog/html-loading-lazy-iframe-budget/",
+      "https://pentaai.site/blog/svg-shape-rendering-icon-grid/"
+    ]
   }
 ]
