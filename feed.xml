@@ -5,7 +5,7 @@
     <link>https://pentaai.site/blog/</link>
     <description>Practical guides to website fonts, colors, CSS and design systems.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>How to Extract a Design System from an Existing Website</title>
       <link>https://pentaai.site/blog/extract-design-system-from-website/</link>
@@ -3093,6 +3093,150 @@
       <category>SVG</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://pentaai.site/blog/svg-vector-effect-non-scaling-stroke/</guid>
+    </item>
+    <item>
+      <title>Control Modal Scroll Chaining with overscroll-behavior</title>
+      <link>https://pentaai.site/blog/css-overscroll-behavior-modal/</link>
+      <description>Control Modal Scroll Chaining with overscroll-behavior. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-overscroll-behavior-modal/</guid>
+    </item>
+    <item>
+      <title>Review Scroll Snap Stops on Touch Interfaces</title>
+      <link>https://pentaai.site/blog/css-scroll-snap-stop-review/</link>
+      <description>Review Scroll Snap Stops on Touch Interfaces. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-scroll-snap-stop-review/</guid>
+    </item>
+    <item>
+      <title>Use caret-color to Preserve Input State Contrast</title>
+      <link>https://pentaai.site/blog/css-caret-color-input-state/</link>
+      <description>Use caret-color to Preserve Input State Contrast. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-caret-color-input-state/</guid>
+    </item>
+    <item>
+      <title>Inspect appearance before Restyling Controls</title>
+      <link>https://pentaai.site/blog/css-appearance-native-control-debug/</link>
+      <description>Inspect appearance before Restyling Controls. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-appearance-native-control-debug/</guid>
+    </item>
+    <item>
+      <title>Make user-select Match Copy Affordances</title>
+      <link>https://pentaai.site/blog/css-user-select-copy-affordance/</link>
+      <description>Make user-select Match Copy Affordances. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-user-select-copy-affordance/</guid>
+    </item>
+    <item>
+      <title>Debug Click-Through Overlays with pointer-events</title>
+      <link>https://pentaai.site/blog/css-pointer-events-overlay-debug/</link>
+      <description>Debug Click-Through Overlays with pointer-events. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/css-pointer-events-overlay-debug/</guid>
+    </item>
+    <item>
+      <title>Release Pointer Capture after a Drag</title>
+      <link>https://pentaai.site/blog/javascript-pointercapture-drag-review/</link>
+      <description>Release Pointer Capture after a Drag. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-pointercapture-drag-review/</guid>
+    </item>
+    <item>
+      <title>Inspect composed Events across Shadow Boundaries</title>
+      <link>https://pentaai.site/blog/javascript-event-composed-shadow-dom/</link>
+      <description>Inspect composed Events across Shadow Boundaries. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-event-composed-shadow-dom/</guid>
+    </item>
+    <item>
+      <title>Batch MutationObserver Changes before Measuring</title>
+      <link>https://pentaai.site/blog/javascript-mutationobserver-batch-changes/</link>
+      <description>Batch MutationObserver Changes before Measuring. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-mutationobserver-batch-changes/</guid>
+    </item>
+    <item>
+      <title>Use queueMicrotask to Clarify State Ordering</title>
+      <link>https://pentaai.site/blog/javascript-queuemicrotask-state-order/</link>
+      <description>Use queueMicrotask to Clarify State Ordering. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-queuemicrotask-state-order/</guid>
+    </item>
+    <item>
+      <title>Tie Fetch Cleanup to AbortController</title>
+      <link>https://pentaai.site/blog/javascript-abortcontroller-fetch-cleanup/</link>
+      <description>Tie Fetch Cleanup to AbortController. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-abortcontroller-fetch-cleanup/</guid>
+    </item>
+    <item>
+      <title>Use URLSearchParams for Shareable Filter State</title>
+      <link>https://pentaai.site/blog/javascript-urlsearchparams-form-state/</link>
+      <description>Use URLSearchParams for Shareable Filter State. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-urlsearchparams-form-state/</guid>
+    </item>
+    <item>
+      <title>Pair pushState with an Explicit Scroll Policy</title>
+      <link>https://pentaai.site/blog/javascript-history-pushstate-scroll/</link>
+      <description>Pair pushState with an Explicit Scroll Policy. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/javascript-history-pushstate-scroll/</guid>
+    </item>
+    <item>
+      <title>Use formaction for Multi-Submit Workflows</title>
+      <link>https://pentaai.site/blog/html-button-formaction-workflow/</link>
+      <description>Use formaction for Multi-Submit Workflows. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-button-formaction-workflow/</guid>
+    </item>
+    <item>
+      <title>Connect output to the Field it Describes</title>
+      <link>https://pentaai.site/blog/html-output-for-validation-message/</link>
+      <description>Connect output to the Field it Describes. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-output-for-validation-message/</guid>
+    </item>
+    <item>
+      <title>Audit details and summary Keyboard Behavior</title>
+      <link>https://pentaai.site/blog/html-details-summary-keyboard/</link>
+      <description>Audit details and summary Keyboard Behavior. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-details-summary-keyboard/</guid>
+    </item>
+    <item>
+      <title>Set iframe Loading Policy Deliberately</title>
+      <link>https://pentaai.site/blog/html-loading-lazy-iframe-budget/</link>
+      <description>Set iframe Loading Policy Deliberately. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/html-loading-lazy-iframe-budget/</guid>
+    </item>
+    <item>
+      <title>Choose shape-rendering for Pixel-Sensitive Icons</title>
+      <link>https://pentaai.site/blog/svg-shape-rendering-icon-grid/</link>
+      <description>Choose shape-rendering for Pixel-Sensitive Icons. Use a focused fixture and document the browser state that makes the result reproducible.</description>
+      <category>Website inspection</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pentaai.site/blog/svg-shape-rendering-icon-grid/</guid>
     </item>
   </channel>
 </rss>
